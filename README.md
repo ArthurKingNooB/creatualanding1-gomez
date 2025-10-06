@@ -28,17 +28,10 @@ Sigue estos pasos para poner en marcha la aplicación en tu entorno local:
 
     Esto abrirá automáticamente tu aplicación en el navegador en `http://localhost:3000`.
 
-## Capturas de Pantalla
-
-Aquí puedes ver una vista previa de la aplicación tal como se presenta en esta entrega:
-
-`
-
-`
 
 ## Autor
 
 *   **Camilo Gomez**
-    *   Ejemplo: `https://github.com/ArthurKingNooB`
+    *    `https://github.com/ArthurKingNooB`
 
 ---
